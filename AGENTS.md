@@ -49,4 +49,5 @@ Workspace cross-dependencies use `workspace:*` / `workspace:^`. The root `tsconf
 ## Commits & releases
 
 - History follows Conventional Commits with optional package scope (`feat:`, `fix:`, `chore:`, `feat(biome-config):`).
+- Lerna applies breaking commits to every package whose files they touch, including tests and docs. Keep unrelated package changes, such as lint cleanup, in separate non-breaking commits.
 - Never bump versions manually — Lerna publishes changed packages from `main` and creates the `chore(release): publish` commit.
