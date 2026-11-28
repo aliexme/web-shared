@@ -1,26 +1,36 @@
 // @vitest-environment happy-dom
 import { render } from '@testing-library/react'
-import { useEffect } from 'react'
+import { type EffectCallback, useEffect } from 'react'
 import { describe, expect, it, vi } from 'vitest'
 
 import { useIsomorphicLayoutEffect } from './useIsomorphicLayoutEffect'
+
+interface ProbeProps {
+  layoutEffect: EffectCallback
+  effect?: EffectCallback
+}
+
+const Probe = ({ layoutEffect, effect }: ProbeProps) => {
+  useIsomorphicLayoutEffect(layoutEffect, [layoutEffect])
+  useEffect(() => effect?.(), [effect])
+
+  return null
+}
 
 describe('useIsomorphicLayoutEffect', () => {
   it('should run before passive effects on the client', () => {
     const order: string[] = []
 
-    const Probe = () => {
-      useIsomorphicLayoutEffect(() => {
-        order.push('layout')
-      })
-      useEffect(() => {
-        order.push('effect')
-      })
-
-      return null
-    }
-
-    render(<Probe />)
+    render(
+      <Probe
+        layoutEffect={() => {
+          order.push('layout')
+        }}
+        effect={() => {
+          order.push('effect')
+        }}
+      />,
+    )
 
     expect(order).toStrictEqual(['layout', 'effect'])
   })
@@ -28,13 +38,7 @@ describe('useIsomorphicLayoutEffect', () => {
   it('should run cleanup on unmount', () => {
     const cleanup = vi.fn()
 
-    const Probe = () => {
-      useIsomorphicLayoutEffect(() => cleanup)
-
-      return null
-    }
-
-    const { unmount } = render(<Probe />)
+    const { unmount } = render(<Probe layoutEffect={() => cleanup} />)
 
     expect(cleanup).not.toHaveBeenCalled()
 
