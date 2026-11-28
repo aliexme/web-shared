@@ -28,6 +28,6 @@
     "access": "public"
   },
   "peerDependencies": {
-    "oxfmt": "^0.72.0"
+    "oxfmt": "^0.80.0"
   }
 }
