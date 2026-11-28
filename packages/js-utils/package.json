@@ -1,6 +1,6 @@
 {
   "name": "@aliexme/js-utils",
-  "version": "4.0.1",
+  "version": "4.1.0",
   "private": false,
   "description": "Tree-shakable JavaScript utilities",
   "homepage": "https://github.com/aliexme/web-shared/tree/main/packages/js-utils",

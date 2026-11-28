@@ -1,6 +1,6 @@
 {
   "name": "@aliexme/react-utils",
-  "version": "6.0.1",
+  "version": "6.0.2",
   "private": false,
   "description": "React hooks and utilities",
   "homepage": "https://github.com/aliexme/web-shared/tree/main/packages/react-utils",
@@ -29,7 +29,7 @@
     "check:ts": "tsc --noEmit"
   },
   "dependencies": {
-    "@aliexme/js-utils": "workspace:^4.0.1"
+    "@aliexme/js-utils": "workspace:^4.1.0"
   },
   "devDependencies": {
     "@testing-library/react": "^16.3.3",

@@ -186,7 +186,7 @@ importers:
   packages/react-utils:
     dependencies:
       '@aliexme/js-utils':
-        specifier: workspace:^4.0.1
+        specifier: workspace:^4.1.0
         version: link:../js-utils
     devDependencies:
       '@testing-library/react':
