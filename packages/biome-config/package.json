@@ -28,6 +28,6 @@
     "access": "public"
   },
   "peerDependencies": {
-    "@biomejs/biome": "^2.0.0"
+    "@biomejs/biome": "^2.6.2"
   }
 }
