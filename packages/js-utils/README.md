@@ -332,6 +332,10 @@ Masks a string, keeping only its last few characters visible (`maxInsecureChars`
 secureString('secret-token') // '****oken'
 ```
 
+#### UNICODE
+
+Unicode character constants for text formatting.
+
 ## License
 
 MIT
