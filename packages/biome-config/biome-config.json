@@ -23,6 +23,8 @@
               [":PACKAGE:", ":PACKAGE_WITH_PROTOCOL:", "!@aliexme/**"],
               "@aliexme/**",
               ":BLANK_LINE:",
+              ":STYLE:",
+              ":BLANK_LINE:",
               ":ALIAS:",
               ":BLANK_LINE:",
               ":PATH:"

@@ -21,4 +21,10 @@ export default defineConfig([
       'astro/prefer-object-class-list': 'error',
     },
   },
+  {
+    name: '@aliexme/eslint-config/astro/imports',
+    rules: {
+      'import-x/no-unresolved': ['error', { ignore: ['^astro:'] }],
+    },
+  },
 ])

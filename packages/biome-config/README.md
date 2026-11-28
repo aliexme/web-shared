@@ -25,7 +25,7 @@ Extend your `biome.json`:
 
 - Formatting follows the repo `.editorconfig` (`useEditorconfig: true`)
 - Single quotes, no semicolons, line width 120
-- Import organization with `@aliexme/**` in its own group
+- Automatic grouping and sorting of imports
 - Automatic sorting of object keys
 - VCS integration: uses `.gitignore` and formats only changed files on the default branch
 

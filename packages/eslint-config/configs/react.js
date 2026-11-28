@@ -4,14 +4,6 @@ import eslintPluginReactHooks from 'eslint-plugin-react-hooks'
 
 export default defineConfig([
   eslintReact.configs['recommended-typescript'],
-  {
-    name: '@aliexme/eslint-config/react',
-    files: ['**/*.ts', '**/*.mts', '**/*.cts', '**/*.tsx'],
-    extends: [eslintReact.configs['recommended-type-checked']],
-    rules: {
-      '@eslint-react/no-unused-props': 'error',
-    },
-  },
   eslintPluginReactHooks.configs.flat['recommended-latest'],
   {
     rules: {

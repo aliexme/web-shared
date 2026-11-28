@@ -40,6 +40,10 @@
       "types": "./index.d.ts",
       "default": "./configs/vue.js"
     },
+    "./svelte": {
+      "types": "./index.d.ts",
+      "default": "./configs/svelte.js"
+    },
     "./astro": {
       "types": "./index.d.ts",
       "default": "./configs/astro.js"
@@ -62,6 +66,7 @@
     "eslint": "^10.3.0",
     "eslint-plugin-astro": "^3.0.0",
     "eslint-plugin-react-hooks": "^7.0.0",
+    "eslint-plugin-svelte": "^3.24.1",
     "eslint-plugin-vue": "^10.0.0"
   },
   "peerDependenciesMeta": {
@@ -72,6 +77,9 @@
       "optional": true
     },
     "eslint-plugin-react-hooks": {
+      "optional": true
+    },
+    "eslint-plugin-svelte": {
       "optional": true
     },
     "eslint-plugin-vue": {
